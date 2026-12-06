@@ -62,7 +62,7 @@ Fully absorbed hits provide no numeric absorbed amount in the native combat log 
 
 ## Known limitations
 
-- Only Power Word: Shield on the player is supported.
+- The Power Word: Shield HUD is only for the player (you). You can't shield a target and see a readout for them.
 - Estimates can differ from actual absorption, particularly for unfamiliar attackers and external shields.
 - Identical enemies and ambiguous combat messages can limit precision.
 - Endgame raids and large-scale PvP have not been extensively tested.
