@@ -1,0 +1,57 @@
+# AbsorbTracker
+
+**Power Word: Shield absorption tracking for OctoWoW (native Vanilla 1.12.1 client).**
+
+AbsorbTracker displays a movable orange segmented HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero.
+
+**Current version:** v1.0.0 · **Author:** Tonedawg · **Game client:** OctoWoW, standard Vanilla 1.12.1 (English combat messages)
+
+## Features
+
+- Tracks Power Word: Shield on the player, including self-cast and external shields.
+- Automatically learns damage profiles from combat.
+- Handles melee, ranged, direct spell and periodic damage.
+- Movable segmented orange HUD.
+- Persistent eligible PvE calibration; PvP calibration is session-only.
+- No additional DLLs or external dependencies.
+
+## Installation
+
+1. Extract the v1.0.0 addon ZIP.
+2. Copy the included AbsorbTracker folder into your WoW Interface/AddOns directory.
+3. Enable the addon at character selection and log in.
+
+When updating, retain your SavedVariables to preserve calibration and HUD settings.
+
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| /at help | List commands |
+| /at unlock | Reposition HUD |
+| /at lock | Lock HUD |
+| /at resetpos | Restore default position |
+| /at status | Inspect active shield |
+| /at calibration | Show calibration summaries |
+| /at debug on | Enable diagnostics |
+| /at debug off | Disable diagnostics |
+
+## How estimates work
+
+Some fully absorbed hits provide no numeric absorbed amount in the native combat log. AbsorbTracker estimates those hits from learned attacker profiles and fallback heuristics. External shield strength may be inferred rather than known. The shield aura controls HUD visibility.
+
+## Known limitations
+
+- Only Power Word: Shield on the player is supported.
+- Estimates can differ from actual absorption, particularly for unfamiliar attackers and external shields.
+- Identical enemies and ambiguous combat messages can limit precision.
+- Endgame raids and large-scale PvP have not been extensively tested.
+- Requires English combat messages.
+
+## Bug reports
+
+Use GitHub Issues. Include addon version, player level and armor, shield source, attacker or ability, and relevant diagnostic logs. Redact personal data before posting.
+
+## License
+
+No license has been selected.
