@@ -36,6 +36,26 @@ When updating, retain your SavedVariables to preserve calibration and HUD settin
 | /at debug on | Enable diagnostics |
 | /at debug off | Disable diagnostics |
 
+## HUD Color Customization
+
+AbsorbTracker includes seven selectable HUD colors.
+Color changes take effect immediately and are automatically
+saved between sessions.
+
+| Command | Color |
+|---|---|
+| `/at color orange` | Orange (Default) |
+| `/at color blue` | Light Blue |
+| `/at color green` | Green |
+| `/at color red` | Red |
+| `/at color purple` | Purple |
+| `/at color white` | White |
+| `/at color yellow` | Yellow |
+| `/at colors` | List available colors and current selection |
+
+Color customization is purely cosmetic and does not affect
+absorption tracking, damage estimation, or calibration.
+
 ## How the shield estimates work
 
 Fully absorbed hits provide no numeric absorbed amount in the native combat log for the older clients (such as client 1.12.1 that octowow/twow play on). So AbsorbTracker estimates the amount of damage taken during an absorption by making learned attacker profiles for enemies, and has fallback heuristics in place for new enemies until more information is known. Essentially the addon is making educated guesses based on information that's available to us, and accuracy increases over time. Power Word: Shield's given to you from another player can also be tracked but the rank is inferred based on both player's levels (automatic downranks taken into consideration). 
