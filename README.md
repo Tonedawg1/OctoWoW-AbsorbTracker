@@ -2,17 +2,17 @@
 
 **Power Word: Shield absorption tracking for OctoWoW (native Vanilla 1.12.1 client).**
 
-AbsorbTracker displays a movable orange segmented HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero.
+AbsorbTracker displays a movable orange HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero.
 
 **Current version:** v1.0.0 · **Author:** Tonedawg · **Game client:** OctoWoW, standard Vanilla 1.12.1 (English combat messages)
 
 ## Features
 
 - Tracks Power Word: Shield on the player, including self-cast and external shields.
-- Automatically learns damage profiles from combat.
+- Automatically learns damage profiles from combat to improve accuracy.
 - Handles melee, ranged, direct spell and periodic damage.
-- Movable segmented orange HUD.
-- Persistent eligible PvE calibration; PvP calibration is session-only.
+- Movable HUD.
+- Persistent PvE calibrations; but PvP calibration is session-only as to not make it become too big of a file.
 - No additional DLLs or external dependencies.
 
 ## Installation
@@ -36,9 +36,9 @@ When updating, retain your SavedVariables to preserve calibration and HUD settin
 | /at debug on | Enable diagnostics |
 | /at debug off | Disable diagnostics |
 
-## How estimates work
+## How the shield estimates work
 
-Some fully absorbed hits provide no numeric absorbed amount in the native combat log. AbsorbTracker estimates those hits from learned attacker profiles and fallback heuristics. External shield strength may be inferred rather than known. The shield aura controls HUD visibility.
+Fully absorbed hits provide no numeric absorbed amount in the native combat log for the older clients (such as client 1.12.1 that octowow/twow play on). So AbsorbTracker estimates the amount of damage taken during an absorption by making learned attacker profiles for enemies, and has fallback heuristics in place for new enemies until more information is known. Essentially the addon is making educated guesses based on information that's available to us, and accuracy increases over time. Power Word: Shield's given to you from another player can also be tracked but the rank is inferred based on both player's levels (automatic downranks taken into consideration). 
 
 ## Known limitations
 
@@ -47,11 +47,3 @@ Some fully absorbed hits provide no numeric absorbed amount in the native combat
 - Identical enemies and ambiguous combat messages can limit precision.
 - Endgame raids and large-scale PvP have not been extensively tested.
 - Requires English combat messages.
-
-## Bug reports
-
-Use GitHub Issues. Include addon version, player level and armor, shield source, attacker or ability, and relevant diagnostic logs. Redact personal data before posting.
-
-## License
-
-No license has been selected.
