@@ -2,7 +2,7 @@
 
 **Power Word: Shield absorption tracking for OctoWoW (or native Vanilla 1.12.1 client).**
 
-AbsorbTracker displays a movable HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero.
+AbsorbTracker displays a movable HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero. This is essentially a recreation of a damage absorbtion weakaura as a standalone addon for OctoWoW.
 
 ## Features
 
