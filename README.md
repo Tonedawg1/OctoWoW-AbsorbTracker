@@ -1,10 +1,8 @@
 # AbsorbTracker
 
-**Power Word: Shield absorption tracking for OctoWoW (native Vanilla 1.12.1 client).**
+**Power Word: Shield absorption tracking for OctoWoW (or native Vanilla 1.12.1 client).**
 
 AbsorbTracker displays a movable orange HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero.
-
-**Current version:** v1.0.0 · **Author:** Tonedawg · **Game client:** OctoWoW, standard Vanilla 1.12.1 (English combat messages)
 
 ## Features
 
