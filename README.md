@@ -1,5 +1,7 @@
 # AbsorbTracker
 
+**[Download the latest release](https://github.com/Tonedawg1/OctoWoW-AbsorbTracker/releases/latest)**
+
 **Power Word: Shield absorption tracking for OctoWoW (or native Vanilla 1.12.1 client).**
 
 AbsorbTracker displays a movable HUD estimating how much damage your **Power Word: Shield** can still absorb. It learns damage patterns from combat over time, and the HUD disappears when the actual shield aura ends—not merely when an estimate reaches zero. This is essentially a recreation of a damage absorbtion weakaura as a standalone addon for OctoWoW, because we don't have normal weakauras available to us on the 1.12.1 client.
@@ -15,7 +17,7 @@ AbsorbTracker displays a movable HUD estimating how much damage your **Power Wor
 
 ## Installation
 
-1. Extract the v1.0.0 addon ZIP.
+1. Download the latest `AbsorbTracker` addon ZIP (not the automatically generated source code archive) from the [Releases page](https://github.com/Tonedawg1/OctoWoW-AbsorbTracker/releases/latest) and extract it.
 2. Copy the included AbsorbTracker folder into your WoW Interface/AddOns directory.
 3. Enable the addon at character selection and log in.
 
